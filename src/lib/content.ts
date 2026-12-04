@@ -97,6 +97,16 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    slug: "applypilot",
+    title: "ApplyPilot",
+    category: "AI · Agents",
+    description:
+      "An AI job application agent. It searches job boards with tool calling, filters out roles you can't take, tailors your resume without inventing experience (every line cites your CV, checked in code) and drafts a cover letter. You review and press Apply.",
+    image: "/projects/applypilot.webp",
+    tags: ["Next.js", "Vercel AI SDK", "Gemini", "Tool calling"],
+    url: "https://applypilot-wine-three.vercel.app",
+  },
+  {
     slug: "nefesol",
     title: "Nefesol",
     category: "Climate · Payments",
